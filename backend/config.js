@@ -44,19 +44,19 @@ const settings = {
 
     // External APIs
     ALPHA_VANTAGE_API_KEY: process.env.ALPHA_VANTAGE_API_KEY,
-    TWELVE_DATA_API_KEY: process.env.TWELVE_DATA_API_KEY || '821e4b4a88874941af581ad4d3141d93',
-    EODHD_API_KEY: process.env.EODHD_API_KEY || '6990ef9ee966c5.41761316',
+    TWELVE_DATA_API_KEY: process.env.TWELVE_DATA_API_KEY || '',
+    EODHD_API_KEY: process.env.EODHD_API_KEY || '',
 
     // Together.ai for AI-powered features
-    TOGETHER_API_KEY: process.env.TOGETHER_API_KEY || 'key_CUJoQk5chstN2WCQmjzJT',
+    TOGETHER_API_KEY: process.env.TOGETHER_API_KEY || '',
     TOGETHER_MODEL: process.env.TOGETHER_MODEL || 'Qwen3-Next-80B-A3B-Instruct',
 
     // Gemini for AI assistant
-    GEMINI_API_KEY: process.env.GEMINI_API_KEY || 'AIzaSyAd-S2NjKR86Cb3mnd49a1JIM44apgNirQ',
+    GEMINI_API_KEY: process.env.GEMINI_API_KEY || '',
     GEMINI_MODEL: process.env.GEMINI_MODEL || 'gemini-1.5-flash',
 
     // User API Key for authentication
-    USER_API_KEY: process.env.USER_API_KEY || '2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e',
+    USER_API_KEY: process.env.USER_API_KEY || '',
 
     // Paymob Payment Gateway
     PAYMOB_API_KEY: process.env.PAYMOB_API_KEY || '',
