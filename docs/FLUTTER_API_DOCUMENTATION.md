@@ -17,7 +17,7 @@ X-API-Key: your_api_key_here
 
 **Default API Key (for development):**
 ```
-2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+YOUR_USER_API_KEY
 ```
 
 ## Data Policy (Important)
@@ -54,7 +54,7 @@ GET /api/stocks/{ticker}
 **Example Request:**
 ```http
 GET http://localhost:8010/api/stocks/ETEL
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -117,7 +117,7 @@ GET /api/stocks
 **Example Request:**
 ```http
 GET http://localhost:8010/api/stocks?halal_only=true&page=1&page_size=20
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -163,7 +163,7 @@ GET /api/stocks/search/query
 **Example Request:**
 ```http
 GET http://localhost:8010/api/stocks/search/query?query=telecom&halal_only=true
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -202,7 +202,7 @@ GET /api/market/overview
 **Example Request:**
 ```http
 GET http://localhost:8010/api/market/overview
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -249,7 +249,7 @@ GET /api/market/indices
 **Example Request:**
 ```http
 GET http://localhost:8010/api/market/indices
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -287,7 +287,7 @@ GET /api/market/indices/{symbol}
 **Example Request:**
 ```http
 GET http://localhost:8010/api/market/indices/EGX33
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 ---
@@ -300,7 +300,7 @@ GET /api/market/status
 **Example Request:**
 ```http
 GET http://localhost:8010/api/market/status
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -336,7 +336,7 @@ GET /api/portfolio/recommend
 **Example Request:**
 ```http
 GET http://localhost:8010/api/portfolio/recommend?capital=100000&risk=medium&halal_only=true&max_stocks=5
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -392,7 +392,7 @@ POST /api/portfolio/recommend/advanced
 **Example Request:**
 ```http
 POST http://localhost:8010/api/portfolio/recommend/advanced
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 Content-Type: application/json
 
 {
@@ -413,7 +413,7 @@ GET /api/portfolio/halal-stocks
 **Example Request:**
 ```http
 GET http://localhost:8010/api/portfolio/halal-stocks
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -445,7 +445,7 @@ GET /api/portfolio/haram-stocks
 **Example Request:**
 ```http
 GET http://localhost:8010/api/portfolio/haram-stocks
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 ---
@@ -488,7 +488,7 @@ class ApiService {
   static const String baseUrl = 'http://localhost:8010/api';
   // static const String baseUrl = 'https://your-domain.com/api';
   
-  static const String apiKey = '2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e';
+  static const String apiKey = 'YOUR_USER_API_KEY';
   
   Map<String, String> get _headers => {
     'X-API-Key': apiKey,
@@ -789,7 +789,7 @@ GET /api/stocks/{ticker}/history
 **Example Request:**
 ```http
 GET http://localhost:8010/api/stocks/ETEL/history?days=30
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -939,7 +939,7 @@ GET /api/stocks/{ticker}/recommendation
 **Example Request:**
 ```http
 GET http://localhost:8010/api/stocks/ETEL/recommendation
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -987,7 +987,7 @@ GET /api/market/recommendations/trusted-sources
 **Example Request:**
 ```http
 GET http://localhost:8010/api/market/recommendations/trusted-sources
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -1031,7 +1031,7 @@ GET /api/market/recommendations/ai-insights
 **Example Request:**
 ```http
 GET http://localhost:8010/api/market/recommendations/ai-insights
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -1146,7 +1146,7 @@ Returns comprehensive data quality metrics including fill rates, confidence scor
 **Example Request:**
 ```http
 GET http://localhost:8010/api/market/quality/dashboard
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -1196,7 +1196,7 @@ Returns data trust information for a specific stock including freshness, confide
 **Example Request:**
 ```http
 GET http://localhost:8010/api/market/quality/stock/ETEL
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -1244,7 +1244,7 @@ Returns API latency statistics (p50/p95/p99) and request counts.
 **Example Request:**
 ```http
 GET http://localhost:8010/api/market/performance/stats
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -1293,7 +1293,7 @@ GET /api/market/alerts
 **Example Request:**
 ```http
 GET http://localhost:8010/api/market/alerts?severity=warning
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 #### Acknowledge Alert
@@ -1329,7 +1329,7 @@ GET /api/user/alerts
 **Example Request:**
 ```http
 GET http://localhost:8010/api/user/alerts?unread_only=true
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -1389,7 +1389,7 @@ GET /api/user/signal-feed
 **Example Request:**
 ```http
 GET http://localhost:8010/api/user/signal-feed
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -1442,7 +1442,7 @@ GET /api/user/portfolio/health
 **Example Request:**
 ```http
 GET http://localhost:8010/api/user/portfolio/health
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -1492,7 +1492,7 @@ Records a daily check-in and updates streak counter.
 **Example Request:**
 ```http
 POST http://localhost:8010/api/user/check-in
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 **Response:**
@@ -1550,7 +1550,7 @@ POST /api/user/activity/{activity_type}
 **Example:**
 ```http
 POST http://localhost:8010/api/user/activity/stock_viewed
-X-API-Key: 2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+X-API-Key: YOUR_USER_API_KEY
 ```
 
 #### Get Daily Insights
